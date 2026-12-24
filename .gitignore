@@ -1,0 +1,23 @@
+# Local runtime data and media — never commit these.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+data/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.ts
+*.mts
+*.m2ts
+
+# Local session/settings/token files if copied into the repository.
+autosave.json
+settings.json
+youtube_token.json
+.env
+.streamlit/secrets.toml

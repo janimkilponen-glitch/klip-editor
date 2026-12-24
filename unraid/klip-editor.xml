@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>klip-editor</Name>
+  <Repository>ghcr.io/janimkilponen-glitch/klip-editor:latest</Repository>
+  <Registry>https://github.com/janimkilponen-glitch/klip-editor/pkgs/container/klip-editor</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/janimkilponen-glitch/klip-editor/issues</Support>
+  <Project>https://github.com/janimkilponen-glitch/klip-editor</Project>
+  <Overview>Oulun NMKY basketball clip editor: Basket.fi play-by-play import, game-clock sync, full-game cuts, YouTube chapters and highlight reels. First Unraid phase is for LAN/Tailscale use with YouTube upload hidden (KLIP_EDITOR_YOUTUBE_ENABLED=0); remote YouTube OAuth is planned later. Do not expose port 8501 directly to the internet.</Overview>
+  <Category>MediaApp:Video</Category>
+  <Icon>https://raw.githubusercontent.com/janimkilponen-glitch/klip-editor/main/unraid/klip-editor.png</Icon>
+  <WebUI>http://[IP]:[PORT:8501]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/janimkilponen-glitch/klip-editor/main/unraid/klip-editor.xml</TemplateURL>
+  <ExtraParams>--restart=unless-stopped</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled></DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <DonateImg/>
+  <Requires/>
+  <Config Name="WebUI Port" Target="8501" Default="8501" Mode="tcp" Description="Streamlit web interface. LAN/Tailscale only unless placed behind an authenticated HTTPS reverse proxy." Type="Port" Display="always" Required="true" Mask="false">8501</Config>
+  <Config Name="App state (autosave, settings)" Target="/state" Default="/mnt/user/appdata/klip-editor" Mode="rw" Description="Persistent autosave.json, settings.json and (later) the YouTube OAuth token. Contains the remembered Gemini API key in plain JSON when enabled; keep backups private." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/klip-editor</Config>
+  <Config Name="Saved event data" Target="/data" Default="/mnt/user/appdata/klip-editor/data" Mode="rw" Description="Saved match event JSON/CSV files from the export tab." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/klip-editor/data</Config>
+  <Config Name="Rendered output and projects" Target="/output" Default="/mnt/user/basketball/output" Mode="rw" Description="Default output folder for highlight reels, full-game cuts and saved project JSON files." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/basketball/output</Config>
+  <Config Name="Game downloads (read-only)" Target="/videos" Default="/mnt/user/basketball/download" Mode="ro" Description="Folder containing match recordings. The in-app video picker starts here; files are read by FFmpeg/Gemini and never uploaded through the browser." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/basketball/download</Config>
+  <Config Name="Scratch / temporary segments" Target="/scratch" Default="/mnt/user/appdata/klip-editor/scratch" Mode="rw" Description="TMPDIR for FFmpeg clip segments and thumbnails. Needs several GB free on a fast pool during renders; exclude it from appdata backups." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/klip-editor/scratch</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID owning state and output files (Unraid default: 99 = nobody)." Type="Variable" Display="always" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID owning state and output files (Unraid default: 100 = users)." Type="Variable" Display="always" Required="false" Mask="false">100</Config>
+  <Config Name="Timezone" Target="TZ" Default="Europe/Helsinki" Mode="" Description="Container timezone." Type="Variable" Display="always" Required="false" Mask="false">Europe/Helsinki</Config>
+  <Config Name="YouTube upload (first phase: off)" Target="KLIP_EDITOR_YOUTUBE_ENABLED" Default="0" Mode="" Description="0 hides the YouTube upload card and OAuth client settings. Keep 0 until remote-browser OAuth is implemented; the current loopback OAuth flow only works when the browser runs on the same host as the app." Type="Variable" Display="always" Required="false" Mask="false">0</Config>
+  <Config Name="State directory" Target="KLIP_EDITOR_STATE_DIR" Default="/state" Mode="" Description="Container path for autosave/settings/token files; must match the App state volume target." Type="Variable" Display="advanced" Required="false" Mask="false">/state</Config>
+  <Config Name="Event data directory" Target="KLIP_EDITOR_DATA_DIR" Default="/data" Mode="" Description="Container path for saved event JSON/CSV files; must match the Saved event data volume target." Type="Variable" Display="advanced" Required="false" Mask="false">/data</Config>
+  <Config Name="Default output directory" Target="KLIP_EDITOR_OUTPUT_DIR" Default="/output" Mode="" Description="Default output folder shown in the UI; must match the Rendered output volume target." Type="Variable" Display="advanced" Required="false" Mask="false">/output</Config>
+  <Config Name="Video picker start directory" Target="KLIP_EDITOR_VIDEOS_DIR" Default="/videos" Mode="" Description="Starting folder for the in-app video picker; must match the Game downloads volume target." Type="Variable" Display="advanced" Required="false" Mask="false">/videos</Config>
+  <Config Name="Temp directory" Target="TMPDIR" Default="/scratch" Mode="" Description="Temporary directory used by Python and FFmpeg; must match the Scratch volume target." Type="Variable" Display="advanced" Required="false" Mask="false">/scratch</Config>
+</Container>

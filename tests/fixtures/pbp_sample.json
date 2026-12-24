@@ -1,0 +1,1419 @@
+{
+  "fixture_id": "b406ff6f-a8ef-11f1-89dd-19f9d0b68340",
+  "summary": {
+    "data": {
+      "banner": {
+        "competition": {
+          "id": "8eae2a67-90dc-11f1-a8c6-814ab4ec9e3e",
+          "name": "16-vuotiaat tytöt, valtakunn. I divisioona"
+        },
+        "fixture": {
+          "attendance": null,
+          "attendanceLabel": "Attendance",
+          "broadcasts": [],
+          "competitors": [
+            {
+              "code": null,
+              "colors": {
+                "primary": null,
+                "secondary": null,
+                "tertiary": null
+              },
+              "draw": false,
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "isHome": true,
+              "link": null,
+              "logo": "https://images.dc.connect.sportradar.com/b1ebt/b0e1a3474c4e464fb957d96cd4b8601e?size=400",
+              "name": "Oulun NMKY",
+              "resultPlace": 2,
+              "resultStatus": "CONFIRMED",
+              "score": "50",
+              "secondaryScore": null,
+              "shootOutAttempts": ""
+            },
+            {
+              "code": null,
+              "colors": {
+                "primary": null,
+                "secondary": null,
+                "tertiary": null
+              },
+              "draw": false,
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "isHome": false,
+              "link": null,
+              "logo": "https://images.dc.connect.sportradar.com/b1ebt/5d828cbc42c441ee8242cd75699ccebe?size=400",
+              "name": "Helsingin NMKY",
+              "resultPlace": 1,
+              "resultStatus": "CONFIRMED",
+              "score": "92",
+              "secondaryScore": null,
+              "shootOutAttempts": ""
+            }
+          ],
+          "fixtureProfile": {
+            "efficiencyType": "EFFICIENCY",
+            "foulsAllowedTechnical": 2,
+            "foulsBeforeBonus": 4,
+            "foulsBeforeBonusOvertime": 0,
+            "halfTimeDuration": 15,
+            "maxFoulsPersonal": 5,
+            "maximumPlayersOnCourt": 5,
+            "maximumRosterSize": 14,
+            "midGameJumpBallAllowed": false,
+            "numberOfPeriods": 4,
+            "overtimeAllowed": true,
+            "overtimeLength": 5,
+            "periodBreakDuration": 2,
+            "periodLength": 10,
+            "periodLengthCustomized": {},
+            "pointsFourAllowed": false,
+            "resetFoulsAfterPeriods": [
+              1,
+              2,
+              3
+            ],
+            "resetTimeoutsAfterPeriods": [
+              2,
+              4,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "ruleSet": "FIBA",
+            "shotClock": 24,
+            "simpleTargetScoreEndingAllowed": false,
+            "switchPlayingDirection": [
+              2
+            ],
+            "usePeriodLengthCustomized": false
+          },
+          "id": "b406ff6f-a8ef-11f1-89dd-19f9d0b68340",
+          "labelShootout": null,
+          "leaderStats": {
+            "leaders": []
+          },
+          "leaderStatsLabel": "Statistical Leaders",
+          "name": null,
+          "pool": "",
+          "poolName": "",
+          "series": null,
+          "shootout": {},
+          "sport": "basketball",
+          "startDateTime": "2026-11-28T12:00:00",
+          "status": "CONFIRMED",
+          "timesUnconfirmed": false,
+          "venue": "Ouluhalli"
+        },
+        "isPeriodScoresVertical": false,
+        "season": {
+          "id": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+          "name": "16-vuotiaat tytöt, valtakunn. I divisioona"
+        },
+        "showFixtureName": true
+      },
+      "broadcastsLabels": {
+        "allBroadcasters": "All Broadcasters",
+        "watch": "Watch"
+      },
+      "captainLabel": "C",
+      "config": {
+        "currentPage": "fixture_detail",
+        "navigation": {
+          "main": []
+        },
+        "showEntityLogo": true,
+        "sport": "basketball"
+      },
+      "didNotPlayLabel": "DNP",
+      "fixture": {
+        "ageGroup": "UNDER_16",
+        "attendance": null,
+        "attendanceLabel": "Attendance",
+        "captains": {
+          "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": "ec569212-90bf-11f1-85e0-3b6494574767",
+          "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": "51a74667-ad03-11f1-8fad-ef48e6e2105b"
+        },
+        "competitionName": "16-vuotiaat tytöt, valtakunn. I divisioona",
+        "competitors": [
+          {
+            "code": null,
+            "colors": {
+              "primary": null,
+              "secondary": null,
+              "tertiary": null
+            },
+            "draw": false,
+            "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+            "isHome": true,
+            "link": null,
+            "logo": "https://images.dc.connect.sportradar.com/b1ebt/b0e1a3474c4e464fb957d96cd4b8601e?size=400",
+            "name": "Oulun NMKY",
+            "resultPlace": 2,
+            "resultStatus": "CONFIRMED",
+            "score": "50",
+            "secondaryScore": null,
+            "shootOutAttempts": ""
+          },
+          {
+            "code": null,
+            "colors": {
+              "primary": null,
+              "secondary": null,
+              "tertiary": null
+            },
+            "draw": false,
+            "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+            "isHome": false,
+            "link": null,
+            "logo": "https://images.dc.connect.sportradar.com/b1ebt/5d828cbc42c441ee8242cd75699ccebe?size=400",
+            "name": "Helsingin NMKY",
+            "resultPlace": 1,
+            "resultStatus": "CONFIRMED",
+            "score": "92",
+            "secondaryScore": null,
+            "shootOutAttempts": ""
+          }
+        ],
+        "discipline": null,
+        "externalId": "1008195",
+        "fixtureId": "b406ff6f-a8ef-11f1-89dd-19f9d0b68340",
+        "fixtureType": "REGULAR",
+        "liveDataAvailable": false,
+        "liveVideoAvailable": false,
+        "name": null,
+        "profile": {
+          "efficiencyType": "EFFICIENCY",
+          "foulsAllowedTechnical": 2,
+          "foulsBeforeBonus": 4,
+          "foulsBeforeBonusOvertime": 0,
+          "halfTimeDuration": 15,
+          "maxFoulsPersonal": 5,
+          "maximumPlayersOnCourt": 5,
+          "maximumRosterSize": 14,
+          "midGameJumpBallAllowed": false,
+          "numberOfPeriods": 4,
+          "overtimeAllowed": true,
+          "overtimeLength": 5,
+          "periodBreakDuration": 2,
+          "periodLength": 10,
+          "periodLengthCustomized": {},
+          "pointsFourAllowed": false,
+          "resetFoulsAfterPeriods": [
+            1,
+            2,
+            3
+          ],
+          "resetTimeoutsAfterPeriods": [
+            2,
+            4,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "ruleSet": "FIBA",
+          "shotClock": 24,
+          "simpleTargetScoreEndingAllowed": false,
+          "switchPlayingDirection": [
+            2
+          ],
+          "usePeriodLengthCustomized": false
+        },
+        "seasonId": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+        "series": null,
+        "startTimeLocal": "2026-11-28T12:00:00",
+        "startTimeUTC": "2026-11-28T10:00:00",
+        "status": "CONFIRMED",
+        "statusLabel": "Final",
+        "timesUnconfirmed": false,
+        "timezone": "Europe/Helsinki",
+        "updated": "2026-11-28T12:20:32",
+        "venue": "Ouluhalli",
+        "venueId": "b0c444cb-90a6-11f1-b046-6740da308c18"
+      },
+      "fixtureDetailText": {
+        "ended": "Ended",
+        "live": "Live",
+        "matchEvents": "Match Events",
+        "startingSoon": "Starting soon",
+        "timeUntilStart": "Time until start",
+        "time_score": "Time/Score"
+      },
+      "gameStageLabels": {
+        "all": "All",
+        "final": "Final"
+      },
+      "labels": {
+        "toBeConfirmed": "To Be Confirmed",
+        "toBeConfirmedAbbreviation": "TBC"
+      },
+      "locale": "en-EN",
+      "reverseTeamOrder": false,
+      "seasonId": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+      "showCompetitionName": true,
+      "showDidNotPlay": true,
+      "showTeamStaffStatistics": true,
+      "sub": "statistics",
+      "summary": {},
+      "tabs": [
+        {
+          "active": true,
+          "label": "Box Score",
+          "link": "&~w=f~eJwdjDEOgzAMAL-CPNdSDMHY3Vn7h7jBElLVJZlA_L24451Od0KD5wA0ljwto6KaMRI5ofrmqEth0Xk2SQ6PAT4Rb19cX0FHUOul763v7xbKQ1lO7M6ORe7H_yZaK5K61mQsU05w_QCNsB_d",
+          "sub": "statistics"
+        },
+        {
+          "label": "Play By Play",
+          "link": "&~w=f~eJwdjDEOg0AMBL-CXMfSGQ5jp0-bP5x1bBVFSOmC-DuYbkba2Z1-9BxIxlanZXT2CGURCDtWsC9Nzec5rIAeA31yvH759U77p22xJSM5alFAwc2u-L4x753F4b2E2lQLHSd8BBzU",
+          "sub": "pbp"
+        },
+        {
+          "label": "Shot Chart",
+          "link": "&~w=f~eJwdjEEKg0AMAL8iORvY6BoT7736hbLpGjyUCuqppX-36XGGYT5wwNQAdSX3Y6eoZoxETqi-OOpYWHQYTJJD28Az4uWFtznoHXSs23l_rGU_Q3koy4nd2bHI7_G_idaKpK41GUufE3wvh9sfwQ",
+          "sub": "shot_chart"
+        },
+        {
+          "label": "Leaders",
+          "link": "&~w=f~eJwdzDEOwjAMRuGrVJ6xFLepa7Oz9g6xkn-qOtANxN3BjJ_09N500X0imVtdttnZI5RFIOwYYN-amq9rWAHdJjoyHic_9tQrdYzWx_NKIx21KKDgZr_Bf2XeO4vDewm1pRb6fAEPkh5y",
+          "sub": "leaders"
+        }
+      ],
+      "teamStaff": {}
+    },
+    "links": {
+      "self": "https://embed-api.eui.connect.sportradar.com/v1/embed/322/fixture_detail?fixtureId=b406ff6f-a8ef-11f1-89dd-19f9d0b68340"
+    },
+    "meta": {
+      "code": 200,
+      "codeVersion": "d6cd1e2bd19e03a81132a23b2025920577f84e37",
+      "count": 21,
+      "fromCache": false,
+      "generated": "2026-11-28T16:23:23.167494+00:00Z",
+      "generationTime": 6.294124,
+      "limit": 0,
+      "offset": 0,
+      "time": "2026-11-28T16:23:23.167512+00:00Z",
+      "version": 1
+    }
+  },
+  "detail": {
+    "data": {
+      "banner": {
+        "competition": {
+          "id": "8eae2a67-90dc-11f1-a8c6-814ab4ec9e3e",
+          "name": "16-vuotiaat tytöt, valtakunn. I divisioona"
+        },
+        "fixture": {
+          "attendance": null,
+          "attendanceLabel": "Attendance",
+          "broadcasts": [],
+          "competitors": [
+            {
+              "code": null,
+              "colors": {
+                "primary": null,
+                "secondary": null,
+                "tertiary": null
+              },
+              "draw": false,
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "isHome": true,
+              "link": null,
+              "logo": "https://images.dc.connect.sportradar.com/b1ebt/b0e1a3474c4e464fb957d96cd4b8601e?size=400",
+              "name": "Oulun NMKY",
+              "resultPlace": 2,
+              "resultStatus": "CONFIRMED",
+              "score": "50",
+              "secondaryScore": null,
+              "shootOutAttempts": ""
+            },
+            {
+              "code": null,
+              "colors": {
+                "primary": null,
+                "secondary": null,
+                "tertiary": null
+              },
+              "draw": false,
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "isHome": false,
+              "link": null,
+              "logo": "https://images.dc.connect.sportradar.com/b1ebt/5d828cbc42c441ee8242cd75699ccebe?size=400",
+              "name": "Helsingin NMKY",
+              "resultPlace": 1,
+              "resultStatus": "CONFIRMED",
+              "score": "92",
+              "secondaryScore": null,
+              "shootOutAttempts": ""
+            }
+          ],
+          "fixtureProfile": {
+            "efficiencyType": "EFFICIENCY",
+            "foulsAllowedTechnical": 2,
+            "foulsBeforeBonus": 4,
+            "foulsBeforeBonusOvertime": 0,
+            "halfTimeDuration": 15,
+            "maxFoulsPersonal": 5,
+            "maximumPlayersOnCourt": 5,
+            "maximumRosterSize": 14,
+            "midGameJumpBallAllowed": false,
+            "numberOfPeriods": 4,
+            "overtimeAllowed": true,
+            "overtimeLength": 5,
+            "periodBreakDuration": 2,
+            "periodLength": 10,
+            "periodLengthCustomized": {},
+            "pointsFourAllowed": false,
+            "resetFoulsAfterPeriods": [
+              1,
+              2,
+              3
+            ],
+            "resetTimeoutsAfterPeriods": [
+              2,
+              4,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "ruleSet": "FIBA",
+            "shotClock": 24,
+            "simpleTargetScoreEndingAllowed": false,
+            "switchPlayingDirection": [
+              2
+            ],
+            "usePeriodLengthCustomized": false
+          },
+          "id": "b406ff6f-a8ef-11f1-89dd-19f9d0b68340",
+          "labelShootout": null,
+          "leaderStats": {
+            "leaders": []
+          },
+          "leaderStatsLabel": "Statistical Leaders",
+          "name": null,
+          "pool": "",
+          "poolName": "",
+          "series": null,
+          "shootout": {},
+          "sport": "basketball",
+          "startDateTime": "2026-11-28T12:00:00",
+          "status": "CONFIRMED",
+          "timesUnconfirmed": false,
+          "venue": "Ouluhalli"
+        },
+        "isPeriodScoresVertical": false,
+        "season": {
+          "id": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+          "name": "16-vuotiaat tytöt, valtakunn. I divisioona"
+        },
+        "showFixtureName": true
+      },
+      "broadcastsLabels": {
+        "allBroadcasters": "All Broadcasters",
+        "watch": "Watch"
+      },
+      "captainLabel": "C",
+      "config": {
+        "currentPage": "fixture_detail",
+        "navigation": {
+          "main": []
+        },
+        "showEntityLogo": true,
+        "sport": "basketball"
+      },
+      "fixture": {
+        "ageGroup": "UNDER_16",
+        "attendance": null,
+        "attendanceLabel": "Attendance",
+        "captains": {
+          "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": "ec569212-90bf-11f1-85e0-3b6494574767",
+          "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": "51a74667-ad03-11f1-8fad-ef48e6e2105b"
+        },
+        "competitionName": "16-vuotiaat tytöt, valtakunn. I divisioona",
+        "competitors": [
+          {
+            "code": null,
+            "colors": {
+              "primary": null,
+              "secondary": null,
+              "tertiary": null
+            },
+            "draw": false,
+            "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+            "isHome": true,
+            "link": null,
+            "logo": "https://images.dc.connect.sportradar.com/b1ebt/b0e1a3474c4e464fb957d96cd4b8601e?size=400",
+            "name": "Oulun NMKY",
+            "resultPlace": 2,
+            "resultStatus": "CONFIRMED",
+            "score": "50",
+            "secondaryScore": null,
+            "shootOutAttempts": ""
+          },
+          {
+            "code": null,
+            "colors": {
+              "primary": null,
+              "secondary": null,
+              "tertiary": null
+            },
+            "draw": false,
+            "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+            "isHome": false,
+            "link": null,
+            "logo": "https://images.dc.connect.sportradar.com/b1ebt/5d828cbc42c441ee8242cd75699ccebe?size=400",
+            "name": "Helsingin NMKY",
+            "resultPlace": 1,
+            "resultStatus": "CONFIRMED",
+            "score": "92",
+            "secondaryScore": null,
+            "shootOutAttempts": ""
+          }
+        ],
+        "discipline": null,
+        "externalId": "1008195",
+        "fixtureId": "b406ff6f-a8ef-11f1-89dd-19f9d0b68340",
+        "fixtureType": "REGULAR",
+        "liveDataAvailable": false,
+        "liveVideoAvailable": false,
+        "name": null,
+        "profile": {
+          "efficiencyType": "EFFICIENCY",
+          "foulsAllowedTechnical": 2,
+          "foulsBeforeBonus": 4,
+          "foulsBeforeBonusOvertime": 0,
+          "halfTimeDuration": 15,
+          "maxFoulsPersonal": 5,
+          "maximumPlayersOnCourt": 5,
+          "maximumRosterSize": 14,
+          "midGameJumpBallAllowed": false,
+          "numberOfPeriods": 4,
+          "overtimeAllowed": true,
+          "overtimeLength": 5,
+          "periodBreakDuration": 2,
+          "periodLength": 10,
+          "periodLengthCustomized": {},
+          "pointsFourAllowed": false,
+          "resetFoulsAfterPeriods": [
+            1,
+            2,
+            3
+          ],
+          "resetTimeoutsAfterPeriods": [
+            2,
+            4,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "ruleSet": "FIBA",
+          "shotClock": 24,
+          "simpleTargetScoreEndingAllowed": false,
+          "switchPlayingDirection": [
+            2
+          ],
+          "usePeriodLengthCustomized": false
+        },
+        "seasonId": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+        "series": null,
+        "startTimeLocal": "2026-11-28T12:00:00",
+        "startTimeUTC": "2026-11-28T10:00:00",
+        "status": "CONFIRMED",
+        "statusLabel": "Final",
+        "timesUnconfirmed": false,
+        "timezone": "Europe/Helsinki",
+        "updated": "2026-11-28T12:20:32",
+        "venue": "Ouluhalli",
+        "venueId": "b0c444cb-90a6-11f1-b046-6740da308c18"
+      },
+      "fixtureDetailText": {
+        "ended": "Ended",
+        "live": "Live",
+        "matchEvents": "Match Events",
+        "startingSoon": "Starting soon",
+        "timeUntilStart": "Time until start",
+        "time_score": "Time/Score"
+      },
+      "gameStageLabels": {
+        "all": "All",
+        "final": "Final"
+      },
+      "labels": {
+        "toBeConfirmed": "To Be Confirmed",
+        "toBeConfirmedAbbreviation": "TBC"
+      },
+      "locale": "en-EN",
+      "periodData": [
+        {
+          "bannerMatchEvents": [],
+          "bannerTimelineMatchEvents": [],
+          "durationMinutes": 10,
+          "elapsedMinutesBeforePeriod": 0,
+          "ended": true,
+          "events": [
+            {
+              "bib": "5",
+              "clock": "PT9M48S",
+              "desc": "2pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "a4f42b41-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "2pt",
+              "name": "Leila Möttönen",
+              "periodId": 1,
+              "personId": "5bdfe754-ad03-11f1-bfcf-3f2352c4e9c3",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 10.4,
+              "y": 48.75
+            },
+            {
+              "clock": "PT9M48S",
+              "desc": "Offensive Rebound",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "a7099dc0-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "offensive",
+              "eventType": "rebound",
+              "periodId": 1,
+              "personId": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M37S",
+              "desc": "3pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "ab127bd1-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "3pt",
+              "name": "Elisa Alaluusua",
+              "periodId": 1,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 26.47,
+              "y": 22.65
+            },
+            {
+              "bib": "11",
+              "clock": "PT9M37S",
+              "desc": "Defensive Rebound",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "ae779fd0-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "defensive",
+              "eventType": "rebound",
+              "name": "Julia-Katriina Helle",
+              "periodId": 1,
+              "personId": "ece7a40a-90bf-11f1-96b2-3b6494574767",
+              "personImage": "https://images.dc.connect.sportradar.com/b1ebt/7888d45f5e6c4973aadaa30172dea650?size=400",
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M34S",
+              "desc": "2pt Layup",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "b1e1a5d1-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "layup",
+              "eventType": "2pt",
+              "name": "Kersti Puurunen",
+              "periodId": 1,
+              "personId": "f4387add-90bf-11f1-bfd4-057835d0f3f4",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 93.82,
+              "y": 54.7
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M23S",
+              "desc": "Foul - Personal",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "bd1c1931-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "personal",
+              "eventType": "foul",
+              "name": "Elisa Alaluusua",
+              "periodId": 1,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 0,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": null,
+              "x": 55.61,
+              "y": 24.95
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M7S",
+              "desc": "Foul Drawn",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "d6a9d8b0-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drawn",
+              "eventType": "foul",
+              "name": "Elisa Alaluusua",
+              "periodId": 1,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 2,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": null,
+              "x": 9.27,
+              "y": 51.06
+            },
+            {
+              "bib": "5",
+              "clock": "PT9M1S",
+              "desc": "2pt Layup",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "dfe65931-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": "layup",
+              "eventType": "2pt",
+              "name": "Leila Möttönen",
+              "periodId": 1,
+              "personId": "5bdfe754-ad03-11f1-bfcf-3f2352c4e9c3",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 2,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 7.52,
+              "y": 37.24
+            },
+            {
+              "bib": "28",
+              "clock": "PT8M46S",
+              "desc": "Steal",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "eb3b3260-eb12-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "steal",
+              "name": "Elisa Alaluusua",
+              "periodId": 1,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 2,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 0
+              },
+              "success": null,
+              "x": 85.79,
+              "y": 37.43
+            }
+          ],
+          "isOvertime": false,
+          "isShootout": false,
+          "labels": {
+            "end": "Period 1: End",
+            "shortLabel": "P1",
+            "start": "Period 1: Start"
+          },
+          "periodId": 1,
+          "started": true,
+          "teamScore": {
+            "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+            "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 8
+          }
+        },
+        {
+          "bannerMatchEvents": [],
+          "bannerTimelineMatchEvents": [],
+          "durationMinutes": 10,
+          "elapsedMinutesBeforePeriod": 10,
+          "ended": true,
+          "events": [
+            {
+              "bib": "57",
+              "clock": "PT9M52S",
+              "desc": "Turnover",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "11388281-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "badPass",
+              "eventType": "turnover",
+              "name": "Liisa Anttila",
+              "periodId": 2,
+              "personId": "5216c41c-a955-11f1-9b13-495496710421",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 8
+              },
+              "success": null,
+              "x": 74.46,
+              "y": 82.15
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M52S",
+              "desc": "Steal",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "12df54b0-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "steal",
+              "name": "Elisa Alaluusua",
+              "periodId": 2,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 8
+              },
+              "success": null,
+              "x": 74.46,
+              "y": 82.15
+            },
+            {
+              "bib": "82",
+              "clock": "PT9M45S",
+              "desc": "2pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "15608151-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "2pt",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 2,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": true,
+              "successString": "made",
+              "x": 10.4,
+              "y": 90.4
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M37S",
+              "desc": "2pt Driving Layup",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "1a3c18b1-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drivingLayup",
+              "eventType": "2pt",
+              "name": "Kersti Puurunen",
+              "periodId": 2,
+              "personId": "f4387add-90bf-11f1-bfd4-057835d0f3f4",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 93.41,
+              "y": 59.5
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M29S",
+              "desc": "Defensive Rebound",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "210e4ff0-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "defensive",
+              "eventType": "rebound",
+              "name": "Rilla Parttimaa",
+              "periodId": 2,
+              "personId": "5d766d74-ad03-11f1-bdf3-37b6006e5bf9",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M16S",
+              "desc": "3pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "26b6fb51-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "3pt",
+              "name": "Elisa Alaluusua",
+              "periodId": 2,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 21.83,
+              "y": 89.06
+            },
+            {
+              "bib": "82",
+              "clock": "PT9M3S",
+              "desc": "Defensive Rebound",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "30030c30-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "defensive",
+              "eventType": "rebound",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 2,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "28",
+              "clock": "PT8M51S",
+              "desc": "Foul Drawn",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "3acd3190-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drawn",
+              "eventType": "foul",
+              "name": "Elisa Alaluusua",
+              "periodId": 2,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 10
+              },
+              "success": null,
+              "x": 20.29,
+              "y": 68.33
+            },
+            {
+              "bib": "28",
+              "clock": "PT8M38S",
+              "desc": "2pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "54537701-eb16-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "2pt",
+              "name": "Elisa Alaluusua",
+              "periodId": 2,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 20,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 12
+              },
+              "success": true,
+              "successString": "made",
+              "x": 20.49,
+              "y": 19.39
+            }
+          ],
+          "isOvertime": false,
+          "isShootout": false,
+          "labels": {
+            "end": "Period 2: End",
+            "shortLabel": "P2",
+            "start": "Period 2: Start"
+          },
+          "periodId": 2,
+          "started": true,
+          "teamScore": {
+            "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 28,
+            "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 14
+          }
+        },
+        {
+          "bannerMatchEvents": [],
+          "bannerTimelineMatchEvents": [],
+          "durationMinutes": 10,
+          "elapsedMinutesBeforePeriod": 20,
+          "ended": true,
+          "events": [
+            {
+              "bib": "82",
+              "clock": "PT9M58S",
+              "desc": "Turnover",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "750c49e1-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "outOfBounds",
+              "eventType": "turnover",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 3,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 48,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": null,
+              "x": 49.12,
+              "y": 92.51
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M44S",
+              "desc": "2pt Driving Layup",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "7f3f5f61-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drivingLayup",
+              "eventType": "2pt",
+              "name": "Kersti Puurunen",
+              "periodId": 3,
+              "personId": "f4387add-90bf-11f1-bfd4-057835d0f3f4",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 48,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 91.25,
+              "y": 53.93
+            },
+            {
+              "bib": "82",
+              "clock": "PT9M44S",
+              "desc": "Block",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "82c4dca0-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "block",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 3,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 48,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "clock": "PT9M44S",
+              "desc": "Offensive Rebound",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "83d1dfd0-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "offensive",
+              "eventType": "rebound",
+              "periodId": 3,
+              "personId": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 48,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M34S",
+              "desc": "Foul Drawn",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "9f742770-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drawn",
+              "eventType": "foul",
+              "name": "Elisa Alaluusua",
+              "periodId": 3,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 50,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": null,
+              "x": 72.71,
+              "y": 37.04
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M21S",
+              "desc": "Turnover",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "a9f1b371-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "badPass",
+              "eventType": "turnover",
+              "name": "Elisa Alaluusua",
+              "periodId": 3,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 50,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 22
+              },
+              "success": null,
+              "x": 31.2,
+              "y": 44.34
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M3S",
+              "desc": "2pt Layup",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "b52a5211-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "layup",
+              "eventType": "2pt",
+              "name": "Elisa Alaluusua",
+              "periodId": 3,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 52,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 24
+              },
+              "success": true,
+              "successString": "made",
+              "x": 5.97,
+              "y": 41.65
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M3S",
+              "desc": "Assist",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "b6fc7a00-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "assist",
+              "name": "Rilla Parttimaa",
+              "periodId": 3,
+              "personId": "5d766d74-ad03-11f1-bdf3-37b6006e5bf9",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 52,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 24
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "36",
+              "clock": "PT8M49S",
+              "desc": "Defensive Rebound",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "bfb4d660-eb1b-11f1-a277-b54e0ce59dee",
+              "eventSubType": "defensive",
+              "eventType": "rebound",
+              "name": "anni säkkinen",
+              "periodId": 3,
+              "personId": "f5a6f620-b290-11f1-a53c-2b1c4f32e675",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 52,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 24
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            }
+          ],
+          "isOvertime": false,
+          "isShootout": false,
+          "labels": {
+            "end": "Period 3: End",
+            "shortLabel": "P3",
+            "start": "Period 3: Start"
+          },
+          "periodId": 3,
+          "started": true,
+          "teamScore": {
+            "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 12,
+            "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 14
+          }
+        },
+        {
+          "bannerMatchEvents": [],
+          "bannerTimelineMatchEvents": [],
+          "durationMinutes": 10,
+          "elapsedMinutesBeforePeriod": 30,
+          "ended": true,
+          "events": [
+            {
+              "bib": "9",
+              "clock": "PT9M50S",
+              "desc": "Turnover",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "7f308af1-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "badPass",
+              "eventType": "turnover",
+              "name": "Siiri Ovaska",
+              "periodId": 4,
+              "personId": "e7006fb5-90bf-11f1-ac25-29f90dc2e42d",
+              "personImage": "https://images.dc.connect.sportradar.com/b1ebt/57bcd721fded4163ade95a258d38b996?size=400",
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 60,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 36
+              },
+              "success": null,
+              "x": 73.02,
+              "y": 49.52
+            },
+            {
+              "bib": "82",
+              "clock": "PT9M50S",
+              "desc": "Steal",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "80d82070-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "steal",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 4,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 60,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 36
+              },
+              "success": null,
+              "x": 73.02,
+              "y": 49.52
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M44S",
+              "desc": "Turnover",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "82724871-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "ballHandling",
+              "eventType": "turnover",
+              "name": "Rilla Parttimaa",
+              "periodId": 4,
+              "personId": "5d766d74-ad03-11f1-bdf3-37b6006e5bf9",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 60,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 36
+              },
+              "success": null,
+              "x": 76.21,
+              "y": 48.94
+            },
+            {
+              "bib": "7",
+              "clock": "PT9M44S",
+              "desc": "Steal",
+              "entityId": "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9",
+              "eventId": "85fb6f30-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "steal",
+              "name": "Kersti Puurunen",
+              "periodId": 4,
+              "personId": "f4387add-90bf-11f1-bfd4-057835d0f3f4",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 60,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 36
+              },
+              "success": null,
+              "x": 76.21,
+              "y": 48.94
+            },
+            {
+              "bib": "28",
+              "clock": "PT9M26S",
+              "desc": "2pt Driving Layup",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "9c7d7551-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "drivingLayup",
+              "eventType": "2pt",
+              "name": "Elisa Alaluusua",
+              "periodId": 4,
+              "personId": "51a74667-ad03-11f1-8fad-ef48e6e2105b",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 62,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 38
+              },
+              "success": true,
+              "successString": "made",
+              "x": 7,
+              "y": 43.57
+            },
+            {
+              "bib": "82",
+              "clock": "PT9M26S",
+              "desc": "Assist",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "9e8971f0-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": null,
+              "eventType": "assist",
+              "name": "Ella-Maria Kaikkonen",
+              "periodId": 4,
+              "personId": "01c35d55-b7d3-11f1-819b-7558ba36ef15",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 62,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 38
+              },
+              "success": null,
+              "x": null,
+              "y": null
+            },
+            {
+              "bib": "36",
+              "clock": "PT9M15S",
+              "desc": "Foul - Personal",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "a7095931-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "personal",
+              "eventType": "foul",
+              "name": "anni säkkinen",
+              "periodId": 4,
+              "personId": "f5a6f620-b290-11f1-a53c-2b1c4f32e675",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 62,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 38
+              },
+              "success": null,
+              "x": 92.07,
+              "y": 46.64
+            },
+            {
+              "bib": "7",
+              "clock": "PT8M40S",
+              "desc": "Turnover",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "c9e06a71-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "ballHandling",
+              "eventType": "turnover",
+              "name": "Rilla Parttimaa",
+              "periodId": 4,
+              "personId": "5d766d74-ad03-11f1-bdf3-37b6006e5bf9",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 65,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 38
+              },
+              "success": null,
+              "x": 57.88,
+              "y": 7.1
+            },
+            {
+              "bib": "5",
+              "clock": "PT8M26S",
+              "desc": "3pt Jump Shot",
+              "entityId": "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f",
+              "eventId": "db475f30-eb1e-11f1-a277-b54e0ce59dee",
+              "eventSubType": "jumpShot",
+              "eventType": "3pt",
+              "name": "Leila Möttönen",
+              "periodId": 4,
+              "personId": "5bdfe754-ad03-11f1-bfcf-3f2352c4e9c3",
+              "personImage": null,
+              "scores": {
+                "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 67,
+                "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 38
+              },
+              "success": false,
+              "successString": "missed",
+              "x": 4.74,
+              "y": 95.78
+            }
+          ],
+          "isOvertime": false,
+          "isShootout": false,
+          "labels": {
+            "end": "Period 4: End",
+            "shortLabel": "P4",
+            "start": "Period 4: Start"
+          },
+          "periodId": 4,
+          "started": true,
+          "teamScore": {
+            "5620cfc5-a8ea-11f1-ba3d-e52021cdfcc9": 32,
+            "6bca1ee8-a8ea-11f1-8730-01a9e9453e1f": 14
+          }
+        }
+      ],
+      "reverseTeamOrder": false,
+      "seasonId": "47140700-a8ea-11f1-894f-07b4fc70fc71",
+      "showCompetitionName": true,
+      "sub": "pbp",
+      "summary": {},
+      "tabs": [
+        {
+          "label": "Box Score",
+          "link": "&~w=f~eJwdjDEOgzAMAL-CPNdSDMHY3Vn7h7jBElLVJZlA_L24451Od0KD5wA0ljwto6KaMRI5ofrmqEth0Xk2SQ6PAT4Rb19cX0FHUOul763v7xbKQ1lO7M6ORe7H_yZaK5K61mQsU05w_QCNsB_d",
+          "sub": "statistics"
+        },
+        {
+          "active": true,
+          "label": "Play By Play",
+          "link": "&~w=f~eJwdjDEOg0AMBL-CXMfSGQ5jp0-bP5x1bBVFSOmC-DuYbkba2Z1-9BxIxlanZXT2CGURCDtWsC9Nzec5rIAeA31yvH759U77p22xJSM5alFAwc2u-L4x753F4b2E2lQLHSd8BBzU",
+          "sub": "pbp"
+        },
+        {
+          "label": "Shot Chart",
+          "link": "&~w=f~eJwdjEEKg0AMAL8iORvY6BoT7736hbLpGjyUCuqppX-36XGGYT5wwNQAdSX3Y6eoZoxETqi-OOpYWHQYTJJD28Az4uWFtznoHXSs23l_rGU_Q3koy4nd2bHI7_G_idaKpK41GUufE3wvh9sfwQ",
+          "sub": "shot_chart"
+        },
+        {
+          "label": "Leaders",
+          "link": "&~w=f~eJwdzDEOwjAMRuGrVJ6xFLepa7Oz9g6xkn-qOtANxN3BjJ_09N500X0imVtdttnZI5RFIOwYYN-amq9rWAHdJjoyHic_9tQrdYzWx_NKIx21KKDgZr_Bf2XeO4vDewm1pRb6fAEPkh5y",
+          "sub": "leaders"
+        }
+      ]
+    },
+    "links": {
+      "self": "https://embed-api.eui.connect.sportradar.com/v1/embed/322/fixture_detail?state=eJwdjDEOg0AMBL-CXMfSGQ5jp0-bP5x1bBVFSOmC-DuYbkba2Z1-9BxIxlanZXT2CGURCDtWsC9Nzec5rIAeA31yvH759U77p22xJSM5alFAwc2u-L4x753F4b2E2lQLHSd8BBzU"
+    },
+    "meta": {
+      "code": 200,
+      "codeVersion": "d6cd1e2bd19e03a81132a23b2025920577f84e37",
+      "count": 16,
+      "fromCache": false,
+      "generated": "2026-11-28T16:23:24.102481+00:00Z",
+      "generationTime": 0.317349,
+      "limit": 0,
+      "offset": 0,
+      "time": "2026-11-28T16:23:24.102508+00:00Z",
+      "version": 1
+    }
+  }
+}

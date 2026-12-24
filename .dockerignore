@@ -1,0 +1,30 @@
+# Keep the build context small and free of local state, media and secrets.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/
+prompts/
+output/
+data/
+.git/
+.github/
+.idea/
+.vscode/
+
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.ts
+*.mts
+*.m2ts
+
+# Never bake local session/auth files into the image even if placed in the repo.
+autosave.json
+settings.json
+youtube_token.json
+.streamlit/secrets.toml
+.env
