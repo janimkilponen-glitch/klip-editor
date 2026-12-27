@@ -26,13 +26,15 @@ automatically.
    the bot-triggered `pull_request` CI run in `action_required`, the workflow
    approves that run (and otherwise falls back to `workflow_dispatch`).
 6. **Finalize** — the workflow waits for the required `tests` check to pass and
-   auto-merge to complete. It then closes the issue as completed, dispatches the
-   container image publish workflow on `main`, removes the in-progress labels,
-   and posts a final comment with the merge commit.
+   auto-merge to complete. It then deletes the temporary `ai/issue-<number>`
+   branch, closes the issue as completed, dispatches the container image publish
+   workflow on `main`, removes the in-progress labels, and posts a final comment
+   with the merge commit.
 7. **Issue report** — the workflow comments on the issue at start and finish, and
-   labels it `ai:working`, `ai:pr-open`, or `ai:blocked`. Logs (and optional
-   browser screenshots from `/tmp/klip-screenshots/`) are uploaded as a workflow
-   artifact for 14 days.
+   labels it `ai:working`, `ai:pr-open`, or `ai:blocked`. Temporary logs,
+   comments and screenshots from earlier runs are cleared at preflight, then the
+   current run's logs (and optional browser screenshots from
+   `/tmp/klip-screenshots/`) are uploaded as a workflow artifact for 14 days.
 
 Why are CI approval, issue closing and image publish explicit? Actions performed
 with `GITHUB_TOKEN` do not trigger further workflows or closing-keyword
