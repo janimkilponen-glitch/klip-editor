@@ -68,7 +68,7 @@ comments with the PR link and does not start another agent run.
   permissions (no external directories, no secret reads, no edits to automation
   files, no push/PR/gh commands) and its system prompt.
 - `.github/workflows/issue-agent.yml` — authorization, agent run, tests, PR,
-  CI dispatch, auto-merge and issue reporting.
+  CI approval/dispatch, auto-merge, finalization and issue reporting.
 - `.github/workflows/ci.yml` — GitHub-hosted test workflow (`tests` job), also
   required by branch protection on `main`.
 - `.github/ISSUE_TEMPLATE/issue.yml` — structured issue form.
