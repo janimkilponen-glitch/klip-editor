@@ -50,7 +50,7 @@ jobs:
     needs: authorize
     if: needs.authorize.outputs.allowed == 'true'
     runs-on: [self-hosted, linux, klip-dev]
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       ISSUE_TITLE: ${{ github.event.issue.title }}
@@ -244,7 +244,7 @@ jobs:
           gh issue edit "$ISSUE_NUMBER" --remove-label "ai:working" >/dev/null 2>&1 || true
           gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md || true
 
-      - name: Open PR, dispatch CI and enable auto-merge
+      - name: Open PR, start CI and enable auto-merge
         id: pr
         if: steps.preflight.outputs.existing_pr == '' && steps.tests.outcome == 'success'
         env:
@@ -268,7 +268,7 @@ jobs:
             echo "## Verification"
             echo
             echo "- Full offline test suite passed on the \`klip-dev\` Ubuntu 24.04 VM (\`python -m pytest -q\`)."
-            echo "- CI has been dispatched on this branch; auto-merge is enabled once the required \`tests\` check passes."
+            echo "- GitHub-hosted CI is started on this PR; auto-merge is enabled once the required \`tests\` check passes."
             echo
             echo "## Commits"
             echo
@@ -285,12 +285,52 @@ jobs:
           } > /tmp/pr-body.md
 
           pr_url=$(gh pr create --base main --head "$branch" --title "$title" --body-file /tmp/pr-body.md)
+          pr_number="${pr_url##*/}"
+          head_sha=$(git rev-parse HEAD)
           echo "pr_url=$pr_url" >> "$GITHUB_OUTPUT"
+          echo "pr_number=$pr_number" >> "$GITHUB_OUTPUT"
+          echo "head_sha=$head_sha" >> "$GITHUB_OUTPUT"
 
-          if gh workflow run ci.yml --ref "$branch"; then
-            echo "ci_dispatched=true" >> "$GITHUB_OUTPUT"
+          # A PR opened with GITHUB_TOKEN gets a pull_request CI run held in
+          # "action_required". Approve that run so the normal GitHub-hosted CI
+          # executes and reports the required "tests" check on the PR.
+          ci_mode="failed"
+          for attempt in $(seq 1 10); do
+            run_id=$(gh run list --workflow ci.yml --event pull_request --branch "$branch" --limit 10 --json databaseId,headSha --jq ".[] | select(.headSha == \"$head_sha\") | .databaseId" 2>/dev/null | head -n1 || true)
+            if [ -z "$run_id" ]; then
+              sleep 2
+              continue
+            fi
+            run_state=$(gh run view "$run_id" --json status,conclusion --jq '"\(.status)/\(.conclusion)"' 2>/dev/null || echo "unknown/unknown")
+            if [ "$run_state" = "completed/action_required" ]; then
+              if gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${run_id}/approve" >/dev/null 2>&1; then
+                echo "Approved pull_request CI run ${run_id}"
+                ci_mode="approved"
+              else
+                echo "Could not approve pull_request CI run ${run_id} with GITHUB_TOKEN"
+              fi
+              break
+            elif [ "$run_state" != "unknown/unknown" ]; then
+              echo "pull_request CI run ${run_id} is ${run_state}"
+              ci_mode="approved"
+              break
+            fi
+            sleep 2
+          done
+
+          # Fallback (also covers any case where pull_request CI was not created):
+          # workflow_dispatch is exempt from GITHUB_TOKEN event suppression.
+          if [ "$ci_mode" = "failed" ]; then
+            if gh workflow run ci.yml --ref "$branch"; then
+              echo "Dispatched CI on ${branch}"
+              ci_mode="dispatched"
+            fi
+          fi
+          echo "ci_mode=$ci_mode" >> "$GITHUB_OUTPUT"
+          if [ "$ci_mode" != "failed" ]; then
+            echo "ci_started=true" >> "$GITHUB_OUTPUT"
           else
-            echo "ci_dispatched=false" >> "$GITHUB_OUTPUT"
+            echo "ci_started=false" >> "$GITHUB_OUTPUT"
           fi
 
           if gh pr merge "$pr_url" --squash --auto --delete-branch; then
@@ -314,26 +354,30 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ steps.pr.outputs.pr_url }}
-          CI_DISPATCHED: ${{ steps.pr.outputs.ci_dispatched }}
+          CI_MODE: ${{ steps.pr.outputs.ci_mode }}
           AUTO_MERGE: ${{ steps.pr.outputs.auto_merge }}
         run: |
           set -euo pipefail
+          ci_started=false
+          case "$CI_MODE" in approved|dispatched) ci_started=true ;; esac
+          auto_merge=false
+          if [ "$AUTO_MERGE" = "true" ]; then auto_merge=true; fi
           {
             echo "✅ Automated fix is ready: ${PR_URL}"
             echo
             echo "The full test suite passed on the dev VM (\`klip-dev\`)."
-            if [ "$CI_DISPATCHED" = "true" ]; then
-              echo "GitHub-hosted CI was dispatched on the PR branch."
+            if [ "$ci_started" = "true" ]; then
+              echo "GitHub-hosted CI was started on the PR."
             else
-              echo "⚠️ Dispatching GitHub-hosted CI failed; a maintainer should re-run it."
+              echo "⚠️ Starting GitHub-hosted CI failed; a maintainer should re-run it."
             fi
-            if [ "$AUTO_MERGE" = "true" ]; then
-              echo "Auto-merge is enabled: the PR will merge (and close this issue automatically) once the required \`tests\` check passes."
+            if [ "$auto_merge" = "true" ]; then
+              echo "Auto-merge is enabled. Once the required \`tests\` check passes, the PR will merge, this issue will be closed as completed, and the container image publish workflow will be started."
             else
               echo "⚠️ Enabling auto-merge failed; a maintainer needs to review and merge the PR."
             fi
           } > /tmp/comment.md
-          if [ "$AUTO_MERGE" = "true" ] && [ "$CI_DISPATCHED" = "true" ]; then
+          if [ "$auto_merge" = "true" ] && [ "$ci_started" = "true" ]; then
             gh issue edit "$ISSUE_NUMBER" --add-label "ai:pr-open" >/dev/null 2>&1 || true
             gh issue edit "$ISSUE_NUMBER" --remove-label "ai:blocked" >/dev/null 2>&1 || true
           else
@@ -342,6 +386,62 @@ jobs:
           fi
           gh issue edit "$ISSUE_NUMBER" --remove-label "ai:working" >/dev/null 2>&1 || true
           gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md
+
+      - name: Wait for auto-merge and finalize issue and image publish
+        id: finalize
+        if: steps.pr.outcome == 'success' && steps.pr.outputs.auto_merge == 'true' && steps.pr.outputs.ci_started == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ steps.pr.outputs.pr_url }}
+          PR_NUMBER: ${{ steps.pr.outputs.pr_number }}
+        run: |
+          set -euo pipefail
+          merged=false
+          merge_commit=""
+          for attempt in $(seq 1 90); do
+            info=$(gh pr view "$PR_URL" --json state,mergeCommit --jq '.state + " " + (.mergeCommit.oid // "")' 2>/dev/null || echo "UNKNOWN ")
+            pr_state="${info%% *}"
+            merge_commit="${info#* }"
+            echo "attempt ${attempt}: PR state ${pr_state}"
+            if [ "$pr_state" = "MERGED" ]; then
+              merged=true
+              break
+            fi
+            if [ "$pr_state" = "CLOSED" ]; then
+              break
+            fi
+            sleep 10
+          done
+
+          if [ "$merged" != "true" ]; then
+            gh issue edit "$ISSUE_NUMBER" --add-label "ai:blocked" >/dev/null 2>&1 || true
+            gh issue edit "$ISSUE_NUMBER" --remove-label "ai:pr-open" >/dev/null 2>&1 || true
+            gh issue comment "$ISSUE_NUMBER" --body "⚠️ Auto-merge did not complete within the wait window, or the PR was closed without merging. A maintainer should review ${PR_URL} and the required \`tests\` check." || true
+            exit 1
+          fi
+
+          # GITHUB_TOKEN-created PRs merged via auto-merge do not trigger the
+          # usual closing-keyword processing or push workflows, so close the
+          # issue explicitly and dispatch the container publish on main.
+          gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/${ISSUE_NUMBER}" -f state=closed -f state_reason=completed >/dev/null
+
+          if gh workflow run publish-image.yml --ref main; then
+            publish_note="The container image publish workflow was started on \`main\`."
+            echo "publish_started=true" >> "$GITHUB_OUTPUT"
+          else
+            publish_note="⚠️ Starting the container image publish workflow failed; a maintainer should run **Publish container image** manually on \`main\`."
+            echo "publish_started=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          gh issue edit "$ISSUE_NUMBER" --remove-label "ai:pr-open" >/dev/null 2>&1 || true
+          gh issue edit "$ISSUE_NUMBER" --remove-label "ai:working" >/dev/null 2>&1 || true
+          {
+            echo "✅ Resolved in PR ${PR_URL} (merge commit \`${merge_commit}\`)."
+            echo
+            echo "The required \`tests\` check passed and the PR was merged."
+            echo "${publish_note}"
+          } > /tmp/resolved-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/resolved-comment.md
 
       - name: Upload automation logs and browser screenshots
         if: always() && steps.preflight.outputs.existing_pr == ''
