@@ -21,18 +21,26 @@ automatically.
 4. **Tests** — the workflow commits any remaining changes, rejects changes to
    protected automation files, and runs the full offline pytest suite on the VM.
 5. **PR, CI and auto-merge** — on success it pushes the branch, opens a PR whose
-   body contains `Fixes #<number>`, dispatches `.github/workflows/ci.yml` on the
-   PR branch (GitHub-hosted Ubuntu), and enables squash auto-merge. When the
-   required `tests` check passes, GitHub merges the PR and closes the issue.
-6. **Issue report** — the workflow comments on the issue at start and finish, and
+   body contains `Fixes #<number>`, starts `.github/workflows/ci.yml` on the PR
+   branch (GitHub-hosted Ubuntu), and enables squash auto-merge. If GitHub holds
+   the bot-triggered `pull_request` CI run in `action_required`, the workflow
+   approves that run (and otherwise falls back to `workflow_dispatch`).
+6. **Finalize** — the workflow waits for the required `tests` check to pass and
+   auto-merge to complete. It then closes the issue as completed, dispatches the
+   container image publish workflow on `main`, removes the in-progress labels,
+   and posts a final comment with the merge commit.
+7. **Issue report** — the workflow comments on the issue at start and finish, and
    labels it `ai:working`, `ai:pr-open`, or `ai:blocked`. Logs (and optional
    browser screenshots from `/tmp/klip-screenshots/`) are uploaded as a workflow
    artifact for 14 days.
 
-Why dispatch CI explicitly? PRs created with the workflow's `GITHUB_TOKEN` do
-not trigger `pull_request` workflows (a GitHub safeguard against recursive runs).
-`workflow_dispatch` is exempt, so the workflow starts the GitHub-hosted `tests`
-check itself. No personal access token is required.
+Why are CI approval, issue closing and image publish explicit? Actions performed
+with `GITHUB_TOKEN` do not trigger further workflows or closing-keyword
+processing. GitHub holds the `pull_request` CI run for a bot-opened PR in
+`action_required`; approving it lets CI run normally. After auto-merge, the
+workflow closes the issue itself and dispatches `publish-image.yml` on `main`
+(`workflow_dispatch` is exempt from event suppression). No personal access token
+is required.
 
 ## Issue labels and retries
 
