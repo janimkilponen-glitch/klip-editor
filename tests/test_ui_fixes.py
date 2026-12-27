@@ -834,6 +834,8 @@ def test_sidebar_settings_popover_hides_keys_language_and_system_status(
     outside_texts = "\n".join(_collect_texts(at._tree, skip_block_type="popover"))
     assert "FFmpeg available" in popover_texts
     assert "FFmpeg available" not in outside_texts
+    assert "Language changes take effect immediately." in popover_texts
+    assert "Language changes take effect immediately." not in outside_texts
     assert "YouTube API setup" in popover_texts
     assert "YouTube API setup" not in outside_texts
     # Tabs point to Settings instead of rendering their own API key inputs.
@@ -854,6 +856,7 @@ def test_sidebar_settings_popover_hides_keys_language_and_system_status(
     at.segmented_control(key="lang").set_value("fi").run()
     assert not at.exception
     popover_texts_fi = "\n".join(_collect_texts(_find_popover(at._tree)))
+    assert "Kielen vaihto tulee voimaan heti." in popover_texts_fi
     assert "YouTube API -asetukset" in popover_texts_fi
     assert "Järjestelmän tila" in popover_texts_fi
     assert "FFmpeg käytettävissä" in popover_texts_fi
