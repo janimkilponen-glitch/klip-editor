@@ -130,7 +130,7 @@ Push the project to GitHub and let the included Actions workflow publish `ghcr.i
 
 ## Automated issue resolution (Unraid dev VM)
 
-New issues can be analyzed, implemented, tested, and turned into a PR by OpenCode running on an Ubuntu 24.04 development VM on Unraid. The agent follows [`AGENTS.md`](AGENTS.md) (English/Finnish i18n, real-browser verification for UI changes, offline tests) and runs `.github/workflows/issue-agent.yml` on a dedicated self-hosted runner. When tests pass it opens a PR with `Fixes #<number>`, dispatches GitHub-hosted CI, and enables squash auto-merge; the issue closes automatically on merge.
+New issues can be analyzed, implemented, tested, and turned into a PR by OpenCode running on an Ubuntu 24.04 development VM on Unraid. The agent follows [`AGENTS.md`](AGENTS.md) (English/Finnish i18n, real-browser verification for UI changes, offline tests) and runs `.github/workflows/issue-agent.yml` on a dedicated self-hosted runner. When tests pass it opens a PR with `Fixes #<number>`, starts GitHub-hosted CI, and enables squash auto-merge; once the required `tests` check passes, the PR merges, the issue closes as completed, and the container image publish workflow is started on `main`.
 
 - Issues opened by the repository owner or collaborators trigger automatically. External issues wait for a maintainer to add the `ai:ready` label.
 - Default model: `opencode/deepseek-v4.1-flash-free` (free, no API key). See [`docs/issue-automation.md`](docs/issue-automation.md) for architecture, labels, security model, VM details, and how to switch providers.
