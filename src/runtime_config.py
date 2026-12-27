@@ -11,8 +11,10 @@ Container deployments (Docker / Unraid) override these values:
   (default ``<working directory>/output``).
 - ``KLIP_EDITOR_VIDEOS_DIR`` — starting folder for the server-side video picker
   (default unset: the picker uses the previous path or the home folder).
-- ``KLIP_EDITOR_YOUTUBE_ENABLED`` — set to ``0``/``false``/``no``/``off`` to
-  hide every YouTube upload control. The Unraid image defaults to disabled
+- ``KLIP_EDITOR_YOUTUBE_ENABLED`` — set to ``0``/``false``/``no``/``off``/
+  ``disabled`` to hide every YouTube upload control (``1``/``true``/``yes``/
+  ``on``/``enabled`` enable it; values are case-insensitive and trimmed). The
+  Unraid image defaults to disabled
   because the Desktop-app loopback OAuth flow only works when the browser runs
   on the same machine as the app; a web OAuth flow is planned for later.
 """
@@ -22,8 +24,8 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-_TRUE_VALUES = ("1", "true", "yes", "on")
-_FALSE_VALUES = ("0", "false", "no", "off")
+_TRUE_VALUES = ("1", "true", "yes", "on", "enabled")
+_FALSE_VALUES = ("0", "false", "no", "off", "disabled")
 
 
 def _env_text(name: str) -> str:
