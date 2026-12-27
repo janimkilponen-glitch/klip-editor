@@ -72,6 +72,11 @@ jobs:
         run: |
           set -euo pipefail
           branch="ai/issue-${ISSUE_NUMBER}"
+          # Start each run with clean temporary logs/screenshots so self-hosted
+          # artifacts never include files from an earlier issue.
+          rm -rf /tmp/klip-screenshots
+          rm -f /tmp/agent.log /tmp/pytest.log /tmp/changed-files.txt /tmp/commits.txt \
+            /tmp/issue-prompt.md /tmp/comment.md /tmp/pr-body.md /tmp/resolved-comment.md
           git config user.name "klip-issue-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -421,8 +426,10 @@ jobs:
           fi
 
           # GITHUB_TOKEN-created PRs merged via auto-merge do not trigger the
-          # usual closing-keyword processing or push workflows, so close the
-          # issue explicitly and dispatch the container publish on main.
+          # usual closing-keyword processing or push workflows, so clean up the
+          # branch, close the issue explicitly, and dispatch the container
+          # publish workflow on main.
+          gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/ai/issue-${ISSUE_NUMBER}" >/dev/null 2>&1 || true
           gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/${ISSUE_NUMBER}" -f state=closed -f state_reason=completed >/dev/null
 
           if gh workflow run publish-image.yml --ref main; then
