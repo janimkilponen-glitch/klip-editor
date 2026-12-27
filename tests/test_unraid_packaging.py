@@ -259,6 +259,7 @@ def test_app_container_mode_hides_youtube_and_uses_configured_paths(
     outside_texts = "\n".join(_collect_texts(at._tree, skip_block_type="popover"))
     assert "FFmpeg available" in popover_texts
     assert "System status" in popover_texts
+    assert "Language changes take effect immediately." in popover_texts
     assert "YouTube API setup" not in popover_texts
     assert "Upload to YouTube (optional, unlisted)" not in outside_texts
     assert "Create the full-game video first" not in outside_texts
@@ -286,6 +287,7 @@ def test_app_container_mode_hides_youtube_and_uses_configured_paths(
     at.segmented_control(key="lang").set_value("fi").run()
     assert not at.exception
     popover_texts_fi = "\n".join(_collect_texts(_find_popover(at._tree)))
+    assert "Kielen vaihto tulee voimaan heti." in popover_texts_fi
     assert "Järjestelmän tila" in popover_texts_fi
     assert "YouTube API -asetukset" not in popover_texts_fi
 

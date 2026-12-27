@@ -1441,6 +1441,7 @@ def render_sidebar() -> tuple[str, bool, str]:
                 )
                 st.session_state["_lang_pending_restore"] = lang
 
+            st.caption(t("language_change_hint", lang))
             st.divider()
             curr_key = (
                 st.session_state.get("gemini_api_key")
