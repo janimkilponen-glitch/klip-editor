@@ -102,16 +102,26 @@ def test_runtime_config_path_overrides(tmp_path: Path, monkeypatch) -> None:
     assert runtime_config.videos_dir() == videos
 
 
-@pytest.mark.parametrize("raw", ["0", "false", "FALSE", "no", "off", " off "])
+@pytest.mark.parametrize(
+    "raw", ["0", "false", "FALSE", "no", "off", " off ", "disabled", " Disabled ", "DISABLED"]
+)
 def test_youtube_flag_accepts_false_values(raw: str, monkeypatch) -> None:
     monkeypatch.setenv("KLIP_EDITOR_YOUTUBE_ENABLED", raw)
     assert runtime_config.youtube_upload_enabled() is False
 
 
-@pytest.mark.parametrize("raw", ["1", "true", "YES", "on", " 1 "])
+@pytest.mark.parametrize(
+    "raw", ["1", "true", "YES", "on", " 1 ", "enabled", " Enabled ", "ENABLED"]
+)
 def test_youtube_flag_accepts_true_values(raw: str, monkeypatch) -> None:
     monkeypatch.setenv("KLIP_EDITOR_YOUTUBE_ENABLED", raw)
     assert runtime_config.youtube_upload_enabled() is True
+
+
+@pytest.mark.parametrize("raw", ["disabled", " Disabled ", "DISABLED"])
+def test_env_flag_disabled_overrides_true_default(raw: str, monkeypatch) -> None:
+    monkeypatch.setenv("TEST_RUNTIME_FLAG", raw)
+    assert runtime_config.env_flag("TEST_RUNTIME_FLAG", default=True) is False
 
 
 def test_env_flag_falls_back_for_empty_or_unknown_values(monkeypatch) -> None:
