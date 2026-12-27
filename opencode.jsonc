@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Default model for local and automated runs. Change this line to use another
+  // provider/model after authenticating it on the machine running the agent.
+  "model": "opencode/deepseek-v4.1-flash-free"
+}

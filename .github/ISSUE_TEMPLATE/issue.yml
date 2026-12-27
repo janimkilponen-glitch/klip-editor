@@ -1,0 +1,45 @@
+name: Issue
+description: Report a bug or request a change for Klip Editor
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Klip Editor! Describe one problem or change per issue.
+        Issues opened by the repository owner or collaborators are picked up by the automated resolver.
+        External issues wait until a maintainer adds the `ai:ready` label.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What is wrong, or what should be improved?
+      placeholder: Describe the current behaviour and why it is a problem.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / expected behaviour
+      description: For bugs, include steps to reproduce, expected result, and actual result. For feature requests, describe the desired behaviour.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and tests
+      description: What should be true when this is done? Mention any UI, translation (English/Finnish), or Unraid/Docker considerations.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - UI / translations
+        - Video processing / export
+        - Clock sync / AI features
+        - YouTube upload
+        - Project files / autosave
+        - Unraid / Docker
+        - Other
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, logs, environment details. Do not include API keys, OAuth secrets, or tokens.

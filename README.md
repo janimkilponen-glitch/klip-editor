@@ -66,6 +66,12 @@ A lightweight local Streamlit web application for basketball coaching video anal
 ├── docker-entrypoint.sh      # PUID/PGID mapping and privilege drop
 ├── .dockerignore / .gitignore
 ├── .github/workflows/publish-image.yml  # Builds and pushes the GHCR image
+├── .github/workflows/ci.yml             # GitHub-hosted pytest CI ("tests" check)
+├── .github/workflows/issue-agent.yml    # Issue resolver on the Unraid dev VM
+├── .opencode/agents/issue-resolver.md   # OpenCode issue-resolver agent
+├── AGENTS.md                # Project rules for AI agents
+├── opencode.jsonc           # OpenCode project configuration (default model)
+├── docs/issue-automation.md # Dev VM and issue automation documentation
 ├── unraid/
 │   ├── klip-editor.xml       # Unraid Docker template (LAN, YouTube disabled)
 │   ├── klip-editor.png       # Template icon
@@ -121,6 +127,13 @@ The project can be installed on an existing Unraid server as a Docker container.
 - The same optional environment overrides (`KLIP_EDITOR_STATE_DIR`, `KLIP_EDITOR_DATA_DIR`, `KLIP_EDITOR_OUTPUT_DIR`, `KLIP_EDITOR_VIDEOS_DIR`, `KLIP_EDITOR_YOUTUBE_ENABLED`) work in any Docker deployment.
 
 Push the project to GitHub and let the included Actions workflow publish `ghcr.io/janimkilponen-glitch/klip-editor:latest`, make the GHCR package public, copy `unraid/klip-editor.xml` to Unraid, and start it from **Docker → Add Container**. Full steps, Tailscale/public-access notes, verification and troubleshooting are in [`unraid/README.md`](unraid/README.md).
+
+## Automated issue resolution (Unraid dev VM)
+
+New issues can be analyzed, implemented, tested, and turned into a PR by OpenCode running on an Ubuntu 24.04 development VM on Unraid. The agent follows [`AGENTS.md`](AGENTS.md) (English/Finnish i18n, real-browser verification for UI changes, offline tests) and runs `.github/workflows/issue-agent.yml` on a dedicated self-hosted runner. When tests pass it opens a PR with `Fixes #<number>`, dispatches GitHub-hosted CI, and enables squash auto-merge; the issue closes automatically on merge.
+
+- Issues opened by the repository owner or collaborators trigger automatically. External issues wait for a maintainer to add the `ai:ready` label.
+- Default model: `opencode/deepseek-v4.1-flash-free` (free, no API key). See [`docs/issue-automation.md`](docs/issue-automation.md) for architecture, labels, security model, VM details, and how to switch providers.
 
 ## Testing
 
